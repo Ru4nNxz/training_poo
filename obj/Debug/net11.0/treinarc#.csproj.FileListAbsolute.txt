@@ -1,0 +1,16 @@
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.AssemblyInfoInputs.cache
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.AssemblyInfo.cs
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.csproj.CoreCompileInputs.cache
+C:\Users\ruanp\Downloads\treinarc#\bin\Debug\net11.0\treinarc#.exe
+C:\Users\ruanp\Downloads\treinarc#\bin\Debug\net11.0\treinarc#.deps.json
+C:\Users\ruanp\Downloads\treinarc#\bin\Debug\net11.0\treinarc#.runtimeconfig.json
+C:\Users\ruanp\Downloads\treinarc#\bin\Debug\net11.0\treinarc#.runtimeconfig.dev.json
+C:\Users\ruanp\Downloads\treinarc#\bin\Debug\net11.0\treinarc#.dll
+C:\Users\ruanp\Downloads\treinarc#\bin\Debug\net11.0\treinarc#.pdb
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.dll
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\refint\treinarc#.dll
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.pdb
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.genruntimeconfig.cache
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\ref\treinarc#.dll
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.csproj.Up2Date
