@@ -15,10 +15,10 @@ namespace EmpresaContratos
         
 
 
-        public HorasContrato(double valorHora, int horas)
+        public HorasContrato(DateTime data, double valorHora, int horas)
         {
            
-            DataTrabalho = DateTime.Now;
+            DataTrabalho = data;
             ValorHora = valorHora;
             Horas = horas;
         }
@@ -31,7 +31,7 @@ namespace EmpresaContratos
         public override string ToString()
         {
             return $"""
-              Data: {DataTrabalho}
+              Data(DD/MM/YYYY): {DataTrabalho}
               Valor Por Hora: {ValorHora}
               Horas trabalhadas: {Horas}
             """;

@@ -14,3 +14,4 @@ C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.pdb
 C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.genruntimeconfig.cache
 C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\ref\treinarc#.dll
 C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.csproj.Up2Date
+C:\Users\ruanp\Downloads\treinarc#\obj\Debug\net11.0\treinarc#.sourcelink.json

@@ -10,14 +10,17 @@ namespace EmpresasTrabalhadores
     {
         List<HorasContrato> listaContratos = new List<HorasContrato>();
         public string Nome {get; set; } = "";
+
+        public string Cpf {get; set; } = "";
         public Levels NivelTrabalho {get; set; }
         public double BaseSalary;
         public Departament Departamento {get; private set; }
 
 
-        public Trabalhador(string nome, Levels nivel, double baseSalario, Departament depart)
+        public Trabalhador(string nome, string cpf, Levels nivel, double baseSalario, Departament depart)
         {
             Nome = nome;
+            Cpf = cpf;
             NivelTrabalho = nivel;
             BaseSalary = baseSalario;
             Departamento = depart;
@@ -27,6 +30,7 @@ namespace EmpresasTrabalhadores
         {
             return $"""
               Nome: {Nome}
+              Cpf: {Cpf}
               Nível: {NivelTrabalho}
               Departamento: {Departamento.NomeDepartamento}
               Salário: {BaseSalary}
@@ -49,7 +53,7 @@ namespace EmpresasTrabalhadores
             listaContratos.Remove(id);
         }
 
-        public double Renda(int ano, int mes)
+        public double Renda(int mes, int ano)
         {
 
             double valorContratos = 0;

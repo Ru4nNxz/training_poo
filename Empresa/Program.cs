@@ -4,6 +4,7 @@ using NivelTrabalho;
 using Departamento;
 using System.Globalization;
 using EmpresaContratos;
+using System.Security.Cryptography;
 
 namespace Empresa
 {
@@ -11,51 +12,111 @@ namespace Empresa
     {
         static void Main()
         {
-            Console.WriteLine("Digite o nome do trabalhador:  ");
-            string NameTrab = Console.ReadLine()!;
 
-            Console.WriteLine("Qual nivel de trabalho? ");
-            Levels nivel = Enum.Parse<Levels>(Console.ReadLine()!);
+            List<Trabalhador> listaTrabalhadores = new List<Trabalhador>();
 
-            Console.WriteLine("Qual a base salarial? ");
-            double baseSalarial = double.Parse(Console.ReadLine()!, CultureInfo.InvariantCulture);
 
-            Console.WriteLine("Qual departamento?");
-            string nomeDep = Console.ReadLine()!;
+            char op = 'n';
 
-            Departament dep = new(nomeDep);
 
-            Trabalhador t1 = new Trabalhador(NameTrab, nivel, baseSalarial, dep);
+            do
+            {
 
-            Console.WriteLine("Digite o valor recebido por hora: ");
-            double valor = double.Parse(Console.ReadLine()!);
 
-            Console.WriteLine("Digite as horas trabalhadas: ");
-            int horas = int.Parse(Console.ReadLine()!);
+                Console.WriteLine("Digite o nome do trabalhador:  ");
+                string NameTrab = Console.ReadLine()!;
 
-            HorasContrato cv = new HorasContrato(valor, horas);
+                Console.WriteLine("Digite o cpf do trabalhador:  ");
+                string cpfTrabalhador = Console.ReadLine()!;
 
-            t1.AdicionarContrato(cv);
+                Console.WriteLine("Qual nivel de trabalho? ");
+                Levels nivel = Enum.Parse<Levels>(Console.ReadLine()!);
 
-            Console.WriteLine(cv);
+                Console.WriteLine("Qual a base salarial? ");
+                double baseSalarial = double.Parse(Console.ReadLine()!, CultureInfo.InvariantCulture);
 
-            Console.WriteLine("=== Renda por ano ===");
+                Console.WriteLine("Qual departamento?");
+                string nomeDep = Console.ReadLine()!;
 
-            Console.WriteLine("Digite o ano: ");
-            int ano = int.Parse(Console.ReadLine()!);
+                Departament dep = new(nomeDep);
 
-            Console.WriteLine("Digite o mês: ");
-            int mes = int.Parse(Console.ReadLine()!);
+                Trabalhador t1 = new Trabalhador(NameTrab, cpfTrabalhador, nivel, baseSalarial, dep);
 
-            t1.Renda(ano, mes);
+                listaTrabalhadores.Add(t1);
 
-            Console.WriteLine(t1);
+                Console.WriteLine("Digite a quantidade de contratos: ");
+                int qtdContratos = int.Parse(Console.ReadLine()!);
 
-            Console.WriteLine("Remover contrato: ");
-            string contrato = Console.ReadLine()!;
+                int quantidade = 1;
 
-            t1.RemoverContrato(cv);
+                Console.WriteLine($"=== Contrato {quantidade} ===");
 
+                do
+                {
+
+                    Console.WriteLine("Date (DD/MM/YYYY): ");
+                
+
+                    DateTime dataContrato = DateTime.ParseExact(
+                        Console.ReadLine()!,
+                        "dd/MM/yyyy",
+                        CultureInfo.InvariantCulture
+                    );
+
+
+                    Console.WriteLine("Digite o valor recebido por hora: ");
+                    double valorContrato = double.Parse(Console.ReadLine()!);
+
+                    Console.WriteLine("Digite as horas trabalhadas: ");
+                    int HoraContrato = int.Parse(Console.ReadLine()!);
+
+                    HorasContrato cv = new HorasContrato(dataContrato, valorContrato, HoraContrato);
+
+                    t1.AdicionarContrato(cv);
+
+                    quantidade++;
+
+                    Console.WriteLine("Contrato adicionado!.");
+
+
+                }while(quantidade <= qtdContratos );
+
+                Console.WriteLine("Digite o cpf do trabalhador para calcular renda: ");
+                string cpf =  Console.ReadLine()!.ToLower().Trim();
+
+
+                foreach(Trabalhador t in listaTrabalhadores)
+                {
+                    if(cpf == t.Cpf)
+                    {
+                        Console.WriteLine("digite o mes e ano para calcular a renda:");
+                        string[] mesAno = Console.ReadLine()!.Split('/');
+
+                        int mes =  int.Parse(mesAno[0]);
+                        int ano = int.Parse(mesAno[1]);
+
+                        double renda = t.Renda(mes, ano); 
+
+                        Console.WriteLine("\n=== RELATÓRIO MENSAL ===");
+                        Console.WriteLine("\n=== RELATÓRIO MENSAL ===");
+                        Console.WriteLine($"Nome: {t.Nome}");
+                        Console.WriteLine($"CPF: {t.Cpf}");
+                        Console.WriteLine($"Departamento: {t.Departamento.NomeDepartamento}");
+                        Console.WriteLine($"Renda: {renda}");
+
+                    }
+                }
+
+                Console.WriteLine("Deseja sair?(s/n)");
+                op = char.ToLower(char.Parse(Console.ReadLine()!));
+
+                if(op == 's')
+                {
+                    Console.WriteLine("Saindo do programa...");
+                }
+
+            }while(op != 's');
+            
             
         }
 
