@@ -29,7 +29,7 @@ namespace Empresa
                 Console.WriteLine("Digite o cpf do trabalhador:  ");
                 string cpfTrabalhador = Console.ReadLine()!;
 
-                Console.WriteLine("Qual nivel de trabalho? ");
+                Console.WriteLine("Qual nivel de trabalho (Junior / MidLevel / Senior)? ");
                 Levels nivel = Enum.Parse<Levels>(Console.ReadLine()!);
 
                 Console.WriteLine("Qual a base salarial? ");

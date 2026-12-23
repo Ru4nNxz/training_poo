@@ -8,7 +8,7 @@ namespace EmpresasTrabalhadores
 {
     public class Trabalhador
     {
-        List<HorasContrato> listaContratos = new List<HorasContrato>();
+        public List<HorasContrato> listaContratos = new List<HorasContrato>();
         public string Nome {get; set; } = "";
 
         public string Cpf {get; set; } = "";
@@ -56,7 +56,7 @@ namespace EmpresasTrabalhadores
         public double Renda(int mes, int ano)
         {
 
-            double valorContratos = 0;
+            double valorContratos = BaseSalary;
 
             foreach(HorasContrato contrato in listaContratos)
             {

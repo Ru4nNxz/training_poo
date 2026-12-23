@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ruanp\\Downloads\\treinarc#\\treinarc#.csproj",
+      "projectUniqueName": "C:\\Users\\ruanp\\Downloads\\Empresa\\treinarc#.csproj",
       "projectName": "treinarc#",
-      "projectPath": "C:\\Users\\ruanp\\Downloads\\treinarc#\\treinarc#.csproj",
+      "projectPath": "C:\\Users\\ruanp\\Downloads\\Empresa\\treinarc#.csproj",
       "packagesPath": "C:\\Users\\ruanp\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ruanp\\Downloads\\treinarc#\\obj\\",
+      "outputPath": "C:\\Users\\ruanp\\Downloads\\Empresa\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
